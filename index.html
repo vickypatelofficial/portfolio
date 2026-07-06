@@ -3,482 +3,766 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vicky Patel | Senior Flutter & Mobile App Developer</title>
-  <meta name="description" content="Portfolio of Vicky Patel, a Mid Flutter Developer with 3.5+ years of experience delivering 10+ production-ready Android and iOS applications. Proficient in Clean Architecture, MVVM, BLoC, and Firebase.">
+  <title>Vicky Patel — Flutter & Mobile App Engineer</title>
+  <meta name="description" content="Portfolio of Vicky Patel, a Flutter & Mobile App Developer with 3.5+ years of experience shipping production iOS and Android apps using Clean Architecture, BLoC, and MVVM.">
+  <meta name="theme-color" content="#fcfaf6">
   
-  <!-- CSS Stylesheets -->
-  <link rel="stylesheet" href="style.css">
+  <!-- Preconnect and Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
   
-  <!-- FontAwesome Icons -->
+  <!-- FontAwesome Icons for clean icon display -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Navigation Bar -->
-  <nav class="navbar">
+  <!-- Skip to main content for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="navbar">
     <div class="container nav-container">
-      <a href="#" class="logo">Vicky<span>Patel.</span></a>
+      <a href="#" class="logo" id="nav-brand">Vicky<span>.</span></a>
       
-      <ul class="nav-links">
-        <li><a href="#about" class="active">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-        <li><a href="assets/resume.pdf" download="Vicky_Patel_Resume.pdf" class="btn-cv"><i class="fa-solid fa-download"></i> Resume</a></li>
-      </ul>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
 
-      <div class="mobile-toggle">
-        <i class="fa-solid fa-bars"></i>
+      <div class="nav-actions">
+        <a href="#contact" class="btn-say-hello">Say hello</a>
+        <button class="mobile-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
     </div>
-  </nav>
+  </header>
 
-  <!-- Hero Section -->
-  <section id="about" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <div class="hero-badge">
-          <span class="pulse-dot"></span> Available for Mobile App Engineering
-        </div>
-        <h1 class="hero-title">Vicky Patel</h1>
-        <h2 class="hero-subtitle"><i class="fa-brands fa-flutter" style="color: #00F0FF;"></i> Mid Flutter Developer</h2>
-        <p class="hero-desc">
-          Flutter Developer with <strong>3.5+ years of experience</strong> delivering 10+ production-ready Android and iOS applications. Specialized in Clean Architecture, MVVM, BLoC, Provider, real-time tracking, and seamless payment gateway integrations across mobility, e-commerce, and delivery domains.
-        </p>
+  <main id="main-content">
+    
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
         
-        <div class="hero-actions">
-          <a href="#projects" class="btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
-          <a href="#contact" class="btn-secondary">Get In Touch</a>
-        </div>
-
-        <div class="social-links">
-          <a href="https://github.com/vickypatelofficial" target="_blank" class="social-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
-          <a href="https://linkedin.com/in/vicky-patel-150872229" target="_blank" class="social-icon" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="mailto:vickypatel19092002@gmail.com" class="social-icon" title="Email"><i class="fa-solid fa-envelope"></i></a>
-          <a href="tel:+917000117034" class="social-icon" title="Phone"><i class="fa-solid fa-phone"></i></a>
-        </div>
-      </div>
-
-      <div class="hero-image-wrapper">
-        <div class="hero-image-card">
-          <img src="assets/profile.jpg" alt="Vicky Patel - Flutter Developer">
-        </div>
-        <div class="floating-tag tag-1">
-          <div class="tag-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
-          <div class="tag-text">
-            <h4>10+ Production Apps</h4>
-            <p>Android & iOS Deployed</p>
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot"></span> Available for Mobile App Engineering
           </div>
-        </div>
-        <div class="floating-tag tag-2">
-          <div class="tag-icon"><i class="fa-solid fa-code"></i></div>
-          <div class="tag-text">
-            <h4>Clean Architecture</h4>
-            <p>MVVM & BLoC Expert</p>
+          <h1 class="hero-title">I build mobile apps that feel intuitive and run flawlessly</h1>
+          <p class="hero-subtitle">
+            A Flutter & mobile engineer who gets product. I take ideas from design to the App Store—keeping code clean, MVVM/BLoC architectures solid, and user interfaces pixel-perfect along the way.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">Let's talk</a>
+            <a href="#work" class="btn-secondary">Selected Work</a>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Stats Counter Section -->
-  <section class="stats-section">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="glass-card stat-card">
-          <div class="stat-number"><span class="counter" data-target="3.5">0</span>+</div>
-          <div class="stat-label">Years Experience</div>
-        </div>
-        <div class="glass-card stat-card">
-          <div class="stat-number"><span class="counter" data-target="10">0</span>+</div>
-          <div class="stat-label">Apps Deployed</div>
-        </div>
-        <div class="glass-card stat-card">
-          <div class="stat-number"><span class="counter" data-target="60">0</span>+</div>
-          <div class="stat-label">REST APIs Integrated</div>
-        </div>
-        <div class="glass-card stat-card">
-          <div class="stat-number"><span class="counter" data-target="3">0</span>+</div>
-          <div class="stat-label">Business Domains</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills" class="skills-section">
-    <div class="container">
-      <h2 class="section-title">Technical Expertise</h2>
-      <p class="section-subtitle">Comprehensive tech stack and modern software architectures utilized in production.</p>
-      
-      <div class="skills-grid">
-        <!-- Programming & Frameworks -->
-        <div class="glass-card skill-category">
-          <div class="category-header">
-            <div class="category-icon"><i class="fa-solid fa-laptop-code"></i></div>
-            <h3 class="category-title">Core & Frameworks</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="fa-brands fa-flutter" style="color: #00F0FF;"></i> Flutter SDK</span>
-            <span class="skill-tag"><i class="fa-solid fa-code"></i> Dart</span>
-            <span class="skill-tag"><i class="fa-solid fa-terminal"></i> C++</span>
+          <div class="social-links-row">
+            <a href="https://github.com/vickypatelofficial" target="_blank" class="social-icon-btn" aria-label="GitHub Profile" title="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/vicky-patel-150872229" target="_blank" class="social-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:vickypatel19092002@gmail.com" class="social-icon-btn" aria-label="Email Vicky" title="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+917000117034" class="social-icon-btn" aria-label="Call Vicky" title="Phone"><i class="fa-solid fa-phone"></i></a>
           </div>
         </div>
 
-        <!-- Architecture & State Management -->
-        <div class="glass-card skill-category">
-          <div class="category-header">
-            <div class="category-icon"><i class="fa-solid fa-cubes"></i></div>
-            <h3 class="category-title">Architecture & Patterns</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag">Clean Architecture</span>
-            <span class="skill-tag">MVVM Pattern</span>
-            <span class="skill-tag">BLoC State Management</span>
-            <span class="skill-tag">Provider</span>
-            <span class="skill-tag">GetX</span>
-            <span class="skill-tag">OOPs & SOLID Principles</span>
-          </div>
-        </div>
-
-        <!-- Backend & APIs -->
-        <div class="glass-card skill-category">
-          <div class="category-header">
-            <div class="category-icon"><i class="fa-solid fa-network-wired"></i></div>
-            <h3 class="category-title">Backend & Networking</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag">RESTful APIs</span>
-            <span class="skill-tag">Dio HTTP Client</span>
-            <span class="skill-tag">JSON Parsing</span>
-            <span class="skill-tag">Socket.IO Real-Time</span>
-            <span class="skill-tag">HTTP Networking</span>
-          </div>
-        </div>
-
-        <!-- Database & Cloud -->
-        <div class="glass-card skill-category">
-          <div class="category-header">
-            <div class="category-icon"><i class="fa-solid fa-database"></i></div>
-            <h3 class="category-title">Database & Persistence</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="fa-solid fa-fire" style="color: #FFA600;"></i> Firebase Firestore</span>
-            <span class="skill-tag">SQLite Local DB</span>
-            <span class="skill-tag">Hive Storage</span>
-          </div>
-        </div>
-
-        <!-- Integrations -->
-        <div class="glass-card skill-category">
-          <div class="category-header">
-            <div class="category-icon"><i class="fa-solid fa-plug"></i></div>
-            <h3 class="category-title">Third-Party SDKs</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="fa-solid fa-map-location-dot"></i> Google Maps</span>
-            <span class="skill-tag"><i class="fa-solid fa-credit-card"></i> Razorpay Payment</span>
-            <span class="skill-tag"><i class="fa-solid fa-wallet"></i> PhonePe SDK</span>
-            <span class="skill-tag"><i class="fa-solid fa-video"></i> Agora RTC (Audio/Video)</span>
-            <span class="skill-tag">OTP Authentication</span>
-          </div>
-        </div>
-
-        <!-- Developer Tools -->
-        <div class="glass-card skill-category">
-          <div class="category-header">
-            <div class="category-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
-            <h3 class="category-title">Developer Tools</h3>
-          </div>
-          <div class="skill-tags">
-            <span class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</span>
-            <span class="skill-tag">VS Code</span>
-            <span class="skill-tag">Android Studio</span>
-            <span class="skill-tag">Postman API</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience" class="experience-section">
-    <div class="container">
-      <h2 class="section-title">Work Experience</h2>
-      <p class="section-subtitle">Proven track record of engineering scalable cross-platform mobile solutions.</p>
-      
-      <div class="timeline">
-        <!-- Techland IT Solution -->
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="glass-card timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="role-title">Mid Flutter Developer</h3>
-                <h4 class="company-name">Techland IT Solution</h4>
+        <!-- Interactive Phone Mockup Carousel -->
+        <div class="hero-phone-wrap">
+          <div class="hero-phone-ambient"></div>
+          <div class="hero-phone-tilt">
+            <div class="hero-phone-float">
+              
+              <!-- Phone Device Container -->
+              <div class="hero-phone-device">
+                <div class="hero-phone-btn hero-phone-btn--silent"></div>
+                <div class="hero-phone-btn hero-phone-btn--volume-up"></div>
+                <div class="hero-phone-btn hero-phone-btn--volume-down"></div>
+                <div class="hero-phone-btn hero-phone-btn--power"></div>
+                
+                <div class="hero-phone-bezel">
+                  <div class="hero-phone-island">
+                    <span class="hero-phone-island-lens"></span>
+                  </div>
+                  <div class="hero-phone-screen">
+                    <div class="hero-phone-glare"></div>
+                    
+                    <!-- App Screenshot Carousel -->
+                    <div class="hero-phone-app">
+                      <div class="hero-phone-carousel">
+                        <div class="hero-phone-slide active">
+                          <img src="assets/images/poolpal.jpg" alt="PoolPal Mobile Application Screen" class="hero-phone-shot">
+                        </div>
+                        <div class="hero-phone-slide">
+                          <img src="assets/images/zenfoo.jpg" alt="Zenfoo Delivery Application Screen" class="hero-phone-shot">
+                        </div>
+                        <div class="hero-phone-slide">
+                          <img src="assets/images/astrosane.jpg" alt="Astrosane Astrology Application Screen" class="hero-phone-shot">
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <div class="hero-phone-home-indicator"></div>
+                  </div>
+                </div>
               </div>
-              <span class="work-date"><i class="fa-regular fa-calendar-days"></i> Nov 2025 – June 2026</span>
-            </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Engineered a production-ready mobility platform with 2 Flutter applications (User and Driver) featuring 15+ ride booking capabilities.</li>
-                <li>Built real-time ride tracking, driver matching, navigation, and in-app messaging across 2 applications using Socket.IO, Google Maps, and Firestore.</li>
-                <li>Integrated 40+ REST APIs, Firebase, Razorpay, and OTP authentication to deliver secure mobile applications.</li>
-              </ul>
-            </div>
-          </div>
-        </div>
 
-        <!-- Max Multisoft -->
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="glass-card timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="role-title">Flutter Developer</h3>
-                <h4 class="company-name">Max Multisoft</h4>
+              <!-- Carousel Controls and Captions -->
+              <p class="hero-phone-caption" id="phone-slide-caption">PoolPal — Live tracking and ride sharing app</p>
+              <div class="hero-phone-dots" role="tablist" aria-label="Phone Screenshot Slides">
+                <button class="hero-phone-dot active" role="tab" aria-selected="true" aria-label="Slide 1" data-index="0"></button>
+                <button class="hero-phone-dot" role="tab" aria-selected="false" aria-label="Slide 2" data-index="1"></button>
+                <button class="hero-phone-dot" role="tab" aria-selected="false" aria-label="Slide 3" data-index="2"></button>
               </div>
-              <span class="work-date"><i class="fa-regular fa-calendar-days"></i> Nov 2023 – Oct 2025</span>
-            </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Delivered 3 production Flutter applications for multi-vendor e-commerce, inventory management, and communication platforms using Clean Architecture and MVVM.</li>
-                <li>Streamlined end-to-end order processing across 3 Flutter applications, covering inventory management, wallet, payments, and real-time order tracking.</li>
-                <li>Connected 50+ REST APIs with Firebase, Google Maps, PhonePe SDK, Razorpay, and social authentication across multiple production applications.</li>
-              </ul>
+
             </div>
           </div>
+          <div class="hero-phone-shadow"></div>
         </div>
 
-        <!-- Satya Kabir E-Solutions -->
-        <div class="timeline-item">
-          <div class="timeline-dot"></div>
-          <div class="glass-card timeline-content">
-            <div class="timeline-header">
-              <div>
-                <h3 class="role-title">Flutter Developer</h3>
-                <h4 class="company-name">Satya Kabir E-Solutions Pvt. Ltd.</h4>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-grid">
+          
+          <div class="stat-card">
+            <h3 class="stat-number">3.5+</h3>
+            <p class="stat-label">Years of Craft</p>
+          </div>
+          
+          <div class="stat-card">
+            <h3 class="stat-number">10+</h3>
+            <p class="stat-label">Apps Deployed</p>
+          </div>
+          
+          <div class="stat-card">
+            <h3 class="stat-number">60+</h3>
+            <p class="stat-label">REST APIs Integrated</p>
+          </div>
+
+          <div class="stat-card">
+            <h3 class="stat-number">3+</h3>
+            <p class="stat-label">Business Domains</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach Section -->
+    <section id="approach" class="approach-section">
+      <div class="container">
+        <div class="section-header-block">
+          <p class="section-tagline">How I Work</p>
+          <h2 class="section-heading">Clean code is only half the battle</h2>
+        </div>
+        
+        <div class="approach-grid">
+          
+          <div class="approach-card">
+            <div class="approach-num">01</div>
+            <h3 class="approach-title">Strategy & Architecture</h3>
+            <p class="approach-desc">
+              Before writing any code, I map out application modules. Deferring to MVVM and SOLID principles ensures a maintainable structure that stays clean as features scale.
+            </p>
+          </div>
+
+          <div class="approach-card">
+            <div class="approach-num">02</div>
+            <h3 class="approach-title">Craft & Execution</h3>
+            <p class="approach-desc">
+              I build with Flutter & Dart, writing reusable widget systems and utilizing predictive state management (BLoC, Provider) for responsive layouts and seamless interfaces.
+            </p>
+          </div>
+
+          <div class="approach-card">
+            <div class="approach-num">03</div>
+            <h3 class="approach-title">Launch & Verification</h3>
+            <p class="approach-desc">
+              Shipping is a process. I handle store submissions, build configurations, staged rollouts, and implement logging/analytics to continuously optimize based on crash rates and user logs.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Section -->
+    <section id="work" class="work-section">
+      <div class="container">
+        <div class="section-header-block">
+          <p class="section-tagline">Selected Work</p>
+          <h2 class="section-heading">Featured Products</h2>
+        </div>
+
+        <div class="work-grid">
+          
+          <!-- PoolPal Card -->
+          <div class="work-card" data-modal="modal-poolpal" tabindex="0" role="button" aria-label="View PoolPal Project Details">
+            <div class="work-card-media">
+              <img src="assets/images/poolpal.jpg" alt="PoolPal Mobility App screenshot" class="work-card-image">
+            </div>
+            <div class="work-card-body">
+              <div class="work-card-meta">
+                <span class="work-card-cat">Mobility · Live</span>
+                <span class="work-card-date">2026</span>
               </div>
-              <span class="work-date"><i class="fa-regular fa-calendar-days"></i> Nov 2022 – Oct 2023</span>
+              <h3 class="work-card-title">PoolPal - Smart Carpooling & Mobility</h3>
+              <p class="work-card-summary">
+                India's all-in-one ridesharing platform. Integrates peer-to-peer carpooling (PoolPal Dosti), taxi bookings (7 vehicle types), logistics cargo transport (up to 20 Tons), pilgrimages, and hotel bookings.
+              </p>
+              <div class="work-card-tags">
+                <span>Flutter</span>
+                <span>Socket.IO</span>
+                <span>Google Maps</span>
+                <span>BLoC</span>
+              </div>
+              <span class="work-card-cta-link">See case study <i class="fa-solid fa-arrow-right"></i></span>
             </div>
-            <div class="timeline-body">
-              <ul>
-                <li>Designed reusable UI components across 3 business domains—e-commerce, service management, and social platforms.</li>
-                <li>Applied GetX and Provider for state management while connecting 30+ REST APIs and Firebase services.</li>
-                <li>Enabled Google Maps, push notifications, OTP authentication, and real-time features across 10+ production modules.</li>
-              </ul>
+          </div>
+
+          <!-- Zenfoo Card -->
+          <div class="work-card" data-modal="modal-zenfoo" tabindex="0" role="button" aria-label="View Zenfoo Project Details">
+            <div class="work-card-media">
+              <img src="assets/images/zenfoo.jpg" alt="Zenfoo Delivery App screenshot" class="work-card-image">
             </div>
+            <div class="work-card-body">
+              <div class="work-card-meta">
+                <span class="work-card-cat">Multi-Vendor E-Commerce</span>
+                <span class="work-card-date">2025</span>
+              </div>
+              <h3 class="work-card-title">Zenfoo - Food & Retail Delivery</h3>
+              <p class="work-card-summary">
+                Three applications (Customer, Merchant, Delivery Rider) featuring dynamic store tracking, offline-first caching, and PhonePe payment SDK.
+              </p>
+              <div class="work-card-tags">
+                <span>Flutter</span>
+                <span>Firestore</span>
+                <span>PhonePe SDK</span>
+                <span>MVVM</span>
+              </div>
+              <span class="work-card-cta-link">See case study <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+          <!-- Astrosane Card -->
+          <div class="work-card" data-modal="modal-astrosane" tabindex="0" role="button" aria-label="View Astrosane Project Details">
+            <div class="work-card-media">
+              <img src="assets/images/astrosane.jpg" alt="Astrosane Consultation App screenshot" class="work-card-image">
+            </div>
+            <div class="work-card-body">
+              <div class="work-card-meta">
+                <span class="work-card-cat">Audio/Video Consultation</span>
+                <span class="work-card-date">2025</span>
+              </div>
+              <h3 class="work-card-title">Astrosane - Real-Time Consultation</h3>
+              <p class="work-card-summary">
+                Consultant matchmaking portal powered by Agora RTC. Features real-time audio/video streaming, wallet transactions, and appointment tracking.
+              </p>
+              <div class="work-card-tags">
+                <span>Flutter</span>
+                <span>Agora RTC</span>
+                <span>REST APIs</span>
+                <span>Provider</span>
+              </div>
+              <span class="work-card-cta-link">See case study <i class="fa-solid fa-arrow-right"></i></span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Additional Contributions Sub-section -->
+        <div class="additional-contrib">
+          <h3 class="contrib-title">Additional Contributions</h3>
+          
+          <div class="contrib-list">
+            
+            <div class="contrib-item">
+              <div class="contrib-header">
+                <h4>Techland IT Solution</h4>
+                <span class="contrib-role">Mid Flutter Developer</span>
+              </div>
+              <p class="contrib-desc">
+                Engineered user-driver platforms featuring Google Maps routing, Socket.IO updates, Razorpay gateways, and real-time state listeners for a fleet of 15+ mobility flows.
+              </p>
+            </div>
+
+            <div class="contrib-item">
+              <div class="contrib-header">
+                <h4>Max Multisoft</h4>
+                <span class="contrib-role">Flutter Developer</span>
+              </div>
+              <p class="contrib-desc">
+                Shipped 3 production applications for multi-vendor retail and inventory tracking. Standardized Clean Architecture patterns and integrated robust PhonePe and Razorpay flows.
+              </p>
+            </div>
+
+            <div class="contrib-item">
+              <div class="contrib-header">
+                <h4>Satya Kabir E-Solutions</h4>
+                <span class="contrib-role">Flutter Developer</span>
+              </div>
+              <p class="contrib-desc">
+                Built modular UI modules and connected 30+ REST APIs with GetX state managers for delivery and service platforms. Implemented FCM push alerts.
+              </p>
+            </div>
+
           </div>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="projects-section">
-    <div class="container">
-      <h2 class="section-title">Featured Projects</h2>
-      <p class="section-subtitle">Production mobile applications published on Google Play Store & Apple App Store.</p>
-      
-      <div class="projects-grid">
-        <!-- PoolPal Mobility -->
-        <div class="glass-card project-card">
-          <div class="project-img-wrapper">
-            <img src="assets/images/poolpal.jpg" alt="PoolPal Mobility App Preview">
-            <div class="project-overlay"></div>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section id="story" class="story-section">
+      <div class="container story-grid">
+        
+        <div class="story-image-area">
+          <div class="story-image-frame">
+            <img src="assets/profile.jpg" alt="Vicky Patel Portrait" class="story-profile-pic">
           </div>
-          <div class="project-content">
-            <span class="project-date">Jan 2026 – July 2026</span>
-            <h3 class="project-title">PoolPal - Mobility Ecosystem</h3>
-            <p class="project-desc">
-              Complete mobility ecosystem supporting ride booking, parcel delivery, and ride sharing with real-time driver-passenger matching, live GPS tracking, in-app messaging, wallet management, and push notifications.
+        </div>
+
+        <div class="story-content-area">
+          <p class="section-tagline">The path so far</p>
+          <h2 class="story-title">Crafting mobile experiences that feel natural</h2>
+          
+          <div class="story-text">
+            <p>
+              I don't just write code; I design code that supports user behavior. My journey into mobile development started with a simple question: <em>how can we make mobile apps run smoother?</em> Over the years, that curiosity evolved into a professional standard of shipping production-ready mobile systems.
             </p>
-            <div class="project-tech">
-              <span class="tech-badge">Flutter</span>
-              <span class="tech-badge">Dart</span>
-              <span class="tech-badge">Socket.IO</span>
-              <span class="tech-badge">Google Maps</span>
-              <span class="tech-badge">Firebase</span>
-              <span class="tech-badge">Razorpay</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="btn-store"><i class="fa-brands fa-google-play"></i> PoolPal User</a>
-              <a href="#" class="btn-store"><i class="fa-brands fa-google-play"></i> PoolPal Captain</a>
-              <a href="#" class="btn-store"><i class="fa-brands fa-apple"></i> App Store</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Zenfoo Delivery -->
-        <div class="glass-card project-card">
-          <div class="project-img-wrapper">
-            <img src="assets/images/zenfoo.jpg" alt="Zenfoo Delivery Platform Preview">
-            <div class="project-overlay"></div>
-          </div>
-          <div class="project-content">
-            <span class="project-date">May 2025 – Oct 2025</span>
-            <h3 class="project-title">Zenfoo – Multi-Vendor Platform</h3>
-            <p class="project-desc">
-              Multi-vendor delivery platform supporting Customer, Vendor, and Delivery Partner applications featuring inventory management, order processing, wallet, PhonePe payment SDK, and live verification.
+            <p>
+              From mobility ecosystems with real-time tracking to e-commerce and audio/video calling networks, I have collaborated closely with founders and teams to take ideas from conceptual wireframes to fully published apps.
             </p>
-            <div class="project-tech">
-              <span class="tech-badge">Flutter</span>
-              <span class="tech-badge">Dart</span>
-              <span class="tech-badge">Firebase Firestore</span>
-              <span class="tech-badge">REST APIs</span>
-              <span class="tech-badge">Google Maps</span>
-              <span class="tech-badge">PhonePe SDK</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="btn-store"><i class="fa-brands fa-google-play"></i> Zenfoo-User</a>
-              <a href="#" class="btn-store"><i class="fa-brands fa-apple"></i> Zenfoo AppStore</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Astrosane -->
-        <div class="glass-card project-card">
-          <div class="project-img-wrapper">
-            <img src="assets/images/astrosane.jpg" alt="Astrosane App Preview">
-            <div class="project-overlay"></div>
-          </div>
-          <div class="project-content">
-            <span class="project-date">Jan 2025 – Apr 2025</span>
-            <h3 class="project-title">Astrosane – Consultation App</h3>
-            <p class="project-desc">
-              Astrology consultation platform enabling users to connect with consultants seamlessly with integrated Agora real-time video/audio calling, appointment management, wallet system, and OTP auth.
+            <p>
+              I strive for clean state management, modular logic, and sub-100ms render speeds. When an app simply works and gets out of the user's way, that is where I find success.
             </p>
-            <div class="project-tech">
-              <span class="tech-badge">Flutter</span>
-              <span class="tech-badge">Dart</span>
-              <span class="tech-badge">Agora RTC</span>
-              <span class="tech-badge">Firebase</span>
-              <span class="tech-badge">REST APIs</span>
-            </div>
-            <div class="project-links">
-              <a href="#" class="btn-store"><i class="fa-brands fa-google-play"></i> PlayStore Link</a>
-            </div>
+          </div>
+
+          <div class="story-actions">
+            <a href="assets/resume.pdf" class="btn-primary" download="Vicky_Patel_Resume.pdf"><i class="fa-solid fa-download"></i> Read my Resume</a>
+            <a href="https://linkedin.com/in/vicky-patel-150872229" target="_blank" class="btn-secondary">LinkedIn Profile</a>
           </div>
         </div>
+
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Achievements & Education -->
-  <section class="achievements-section">
-    <div class="container two-col-grid">
-      <!-- Achievements Card -->
-      <div class="glass-card info-card">
-        <div class="info-card-header">
-          <div class="info-icon"><i class="fa-solid fa-trophy"></i></div>
-          <h3 class="category-title">Key Achievements</h3>
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section">
+      <div class="container">
+        
+        <div class="faq-layout">
+          <div class="faq-info">
+            <p class="section-tagline">Common Questions</p>
+            <h2 class="faq-heading">Frequently asked queries</h2>
+            <p class="faq-desc">
+              Have a mobile app in mind? Here is a quick look at how I deliver engineering value and handle projects.
+            </p>
+          </div>
+
+          <div class="faq-accordions">
+            
+            <div class="faq-card">
+              <button class="faq-header" aria-expanded="false">
+                <span>What platforms do you build for?</span>
+                <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  I build for both iOS and Android platforms using Flutter and Dart. This lets us leverage a single cross-platform codebase, maintaining perfect visual consistency and reducing overall development overhead while yielding native performance.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-card">
+              <button class="faq-header" aria-expanded="false">
+                <span>Which state management systems do you prefer?</span>
+                <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  I am highly proficient in BLoC (Business Logic Component), Provider, and GetX. For larger production applications with complex events, I recommend BLoC due to its state predictability and testability. For simpler, faster prototypes, Provider fits perfectly.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-card">
+              <button class="faq-header" aria-expanded="false">
+                <span>Do you assist with publishing to Apple App Store & Google Play Store?</span>
+                <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  Yes. I handle the end-to-end publishing pipeline: configuring build settings, provisioning profiles, submitting test builds via TestFlight and Play Console Staging Tracks, resolving policy reviews, and handling staged rollouts for production releases.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-card">
+              <button class="faq-header" aria-expanded="false">
+                <span>Can you integrate third-party payment gateways and mapping tools?</span>
+                <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  Absolutely. I have extensive experience setting up Google Maps, custom live geolocation layers, and integrating payment systems like Razorpay and PhonePe SDK. I also build real-time socket modules using Socket.IO for features like driver tracking.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-card">
+              <button class="faq-header" aria-expanded="false">
+                <span>Are you available for remote work or contracting?</span>
+                <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  Yes. I work remotely with teams and founders across timezones. I am comfortable collaborating via Git workflows, Slack/Discord, and regular sprints, and I provide updates through Loom videos or test builds.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-card">
+              <button class="faq-header" aria-expanded="false">
+                <span>How fast do you respond to inquiries?</span>
+                <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+              </button>
+              <div class="faq-body">
+                <p>
+                  I typically respond within one business day. If you share details about your app concept, timeframe, and budget in your initial message, I can provide useful feedback and architectural recommendations right away.
+                </p>
+              </div>
+            </div>
+
+          </div>
         </div>
-        <div class="info-list">
-          <div class="info-item">
-            <div class="info-item-icon"><i class="fa-solid fa-circle-check"></i></div>
-            <p>Successfully deployed <strong>10+ production Flutter applications</strong> across mobility, e-commerce, delivery, and consultation domains on both Android & iOS.</p>
-          </div>
-          <div class="info-item">
-            <div class="info-item-icon"><i class="fa-solid fa-circle-check"></i></div>
-            <p>Connected <strong>60+ REST APIs</strong>, Firebase services, Google Maps, Socket.IO, and payment gateways to build secure real-time mobile apps.</p>
-          </div>
-          <div class="info-item">
-            <div class="info-item-icon"><i class="fa-solid fa-circle-check"></i></div>
-            <p>Mentored junior Flutter developers, conducted rigorous code reviews, and promoted Clean Architecture and MVVM best practices.</p>
-          </div>
-        </div>
+
       </div>
+    </section>
 
-      <!-- Education Card -->
-      <div class="glass-card info-card">
-        <div class="info-card-header">
-          <div class="info-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-          <h3 class="category-title">Education</h3>
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        
+        <div class="section-header-block text-center">
+          <p class="section-tagline">Let's Connect</p>
+          <h2 class="section-heading">Start a project or say hello</h2>
         </div>
-        <div style="margin-top: 1rem;">
-          <h4 class="edu-degree">B.Tech in Computer Science & Engineering</h4>
-          <p class="edu-loc"><i class="fa-solid fa-location-dot" style="color: var(--primary);"></i> Bhopal, Madhya Pradesh, India</p>
-          <p class="edu-loc" style="margin-bottom: 1.2rem;"><i class="fa-regular fa-calendar"></i> Graduated: 2025</p>
-          <span class="edu-cgpa"><i class="fa-solid fa-award"></i> CGPA: 7.1 / 10</span>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info -->
+          <div class="contact-info-list">
+            
+            <div class="contact-info-card">
+              <div class="info-card-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div class="info-card-details">
+                <h4>Direct Email</h4>
+                <a href="mailto:vickypatel19092002@gmail.com">vickypatel19092002@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="info-card-icon"><i class="fa-solid fa-phone"></i></div>
+              <div class="info-card-details">
+                <h4>Phone & WhatsApp</h4>
+                <a href="tel:+917000117034">+91 7000117034</a>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="info-card-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div class="info-card-details">
+                <h4>Location</h4>
+                <p>Hyderabad, India</p>
+              </div>
+            </div>
+
+            <div class="contact-info-card">
+              <div class="info-card-icon"><i class="fa-brands fa-github"></i></div>
+              <div class="info-card-details">
+                <h4>GitHub Profile</h4>
+                <a href="https://github.com/vickypatelofficial" target="_blank">github.com/vickypatelofficial</a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-container">
+            <form id="contactForm" class="contact-form">
+              
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-name">Full name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="contact-email">Email address</label>
+                  <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="contact-phone">Phone number (optional)</label>
+                  <input type="tel" id="contact-phone" name="phone" placeholder="+1 (555) 000-0000">
+                </div>
+                
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <input type="text" id="contact-subject" name="subject" placeholder="Mobile App Development Project" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Project description</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Hi Vicky, I want to build a Flutter application..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary btn-submit" id="btn-submit-contact">
+                <span>Send message</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+            </form>
+          </div>
+
         </div>
+
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact Section -->
-  <section id="contact" class="contact-section">
-    <div class="container">
-      <h2 class="section-title">Let's Connect</h2>
-      <p class="section-subtitle">Interested in collaborating or hiring for high-impact mobile development?</p>
-      
-      <div class="contact-grid">
-        <div class="contact-info-boxes">
-          <div class="glass-card contact-box">
-            <div class="contact-box-icon"><i class="fa-solid fa-envelope"></i></div>
-            <div class="contact-box-details">
-              <h4>Direct Email</h4>
-              <a href="mailto:vickypatel19092002@gmail.com">vickypatel19092002@gmail.com</a>
-            </div>
-          </div>
-
-          <div class="glass-card contact-box">
-            <div class="contact-box-icon"><i class="fa-solid fa-phone"></i></div>
-            <div class="contact-box-details">
-              <h4>Phone / WhatsApp</h4>
-              <a href="tel:+917000117034">+91-7000117034</a>
-            </div>
-          </div>
-
-          <div class="glass-card contact-box">
-            <div class="contact-box-icon"><i class="fa-solid fa-location-dot"></i></div>
-            <div class="contact-box-details">
-              <h4>Location</h4>
-              <p>Hyderabad, India</p>
-            </div>
-          </div>
-
-          <div class="glass-card contact-box">
-            <div class="contact-box-icon"><i class="fa-brands fa-github"></i></div>
-            <div class="contact-box-details">
-              <h4>GitHub Profile</h4>
-              <a href="https://github.com/vickypatelofficial" target="_blank">github.com/vickypatelofficial</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Contact Form -->
-        <div class="glass-card contact-form">
-          <form id="contactForm">
-            <div class="form-group">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" class="form-control" placeholder="John Doe" required>
-            </div>
-            <div class="form-group">
-              <label for="email">Your Email</label>
-              <input type="email" id="email" class="form-control" placeholder="john@example.com" required>
-            </div>
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" class="form-control" placeholder="Hi Vicky, let's discuss a mobile application project..." required></textarea>
-            </div>
-            <button type="submit" class="btn-primary" style="width: 100%; justify-content: center;">Send Message <i class="fa-solid fa-paper-plane"></i></button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
+  </main>
 
   <!-- Footer -->
-  <footer>
-    <div class="container">
-      <p>&copy; 2026 Vicky Patel. Crafted for high-performance mobile software development.</p>
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p class="footer-copyright">Copyright &copy; 2026 Vicky Patel — All rights reserved</p>
+      
+      <div class="footer-social-links">
+        <a href="https://github.com/vickypatelofficial" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/vicky-patel-150872229" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="mailto:vickypatel19092002@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
     </div>
   </footer>
 
-  <!-- Back to Top Button -->
-  <div class="back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
+  <!-- Modal Overlays for Selected Work (Hidden by default) -->
+  
+  <!-- PoolPal Modal -->
+  <div id="modal-poolpal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-poolpal-title">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-grid">
+        
+        <div class="modal-info-col">
+          <span class="modal-badge">Featured Case Study</span>
+          <h3 class="modal-title" id="modal-poolpal-title">PoolPal - Carpooling & All-in-One Mobility</h3>
+          <p class="modal-role">Role: Lead Flutter Developer</p>
+          <p class="modal-date">Duration: Jan 2026 – July 2026</p>
+          
+          <div class="modal-section">
+            <h4>Overview</h4>
+            <p>
+              PoolPal is India's smart carpooling and all-in-one mobility ecosystem. The platform serves multiple travel needs from a single application: carpooling (PoolPal Dosti), taxi bookings (bikes, autos, cars), goods transport (from 20 kg parcels to 20-ton industrial loads), bus ticket bookings, pilgrimage packages (Pool Yatra), and hotel bookings.
+            </p>
+            <p>
+              I engineered the cross-platform mobile application, establishing standard Clean Architectures (MVVM/BLoC) to maintain zero layout render delays and highly reliable real-time network states.
+            </p>
+          </div>
+          
+          <div class="modal-section">
+            <h4>Deliverables & Achievements</h4>
+            <ul class="modal-bullet-list">
+              <li>Built **PoolPal Dosti (Carpooling)** integration featuring smart route matching, female-only matches, real-time GPS tracking, and automatic cost splits.</li>
+              <li>Developed **Taxi Booking** modules supporting 7 vehicle types (scooty, bike, auto, cars) with SOS safety button triggers and live Google Maps navigation.</li>
+              <li>Engineered **Goods Transportation** booking systems across 11 vehicle categories, incorporating shipment insurance logs and real-time transit alerts.</li>
+              <li>Created **Pool Yatra** (pilgrimage tourism) and **Hotel Booking** modules connecting dharamshalas, homestays, and budget lodges with instant confirmations.</li>
+              <li>Configured secure UPI, card, and wallet payments alongside SMS OTP phone sign-ins.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-meta-col">
+          <div class="modal-meta-block">
+            <h4>Technologies & Stack</h4>
+            <div class="modal-tags">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Socket.IO</span>
+              <span>Google Maps SDK</span>
+              <span>BLoC State</span>
+              <span>Hive Cache</span>
+              <span>PhonePe SDK</span>
+              <span>Firebase FCM</span>
+            </div>
+          </div>
+          
+          <div class="modal-meta-block">
+            <h4>Business Impact</h4>
+            <p>
+              Designed route matching flows with under 60-second execution times. Supported a scalable network that has saved over 120 tons of CO₂ emissions and completed 1.0M+ rides across 200+ Indian cities.
+            </p>
+          </div>
+
+          <div class="modal-meta-block">
+            <h4>Platform Link</h4>
+            <div class="modal-links">
+              <a href="https://poolpal.in/" target="_blank" class="btn-primary-sm"><i class="fa-solid fa-globe"></i> Visit Website</a>
+              <a href="https://poolpal.in/fpage.php#download" target="_blank" class="btn-secondary-sm"><i class="fa-solid fa-mobile-screen"></i> Get App</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Zenfoo Modal -->
+  <div id="modal-zenfoo" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-zenfoo-title">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-grid">
+        
+        <div class="modal-info-col">
+          <span class="modal-badge">Featured Case Study</span>
+          <h3 class="modal-title" id="modal-zenfoo-title">Zenfoo - Food & Retail Delivery</h3>
+          <p class="modal-role">Role: Lead Flutter Developer</p>
+          <p class="modal-date">Duration: May 2025 – Oct 2025</p>
+          
+          <div class="modal-section">
+            <h4>Overview</h4>
+            <p>
+              Zenfoo is a multi-vendor logistics and delivery platform operating across India. The ecosystem connects Customers, local Merchant Stores (food, grocery, retail), and Delivery Partners using three distinct Flutter mobile clients synchronized with a central administrative dashboard.
+            </p>
+          </div>
+          
+          <div class="modal-section">
+            <h4>Deliverables & Achievements</h4>
+            <ul class="modal-bullet-list">
+              <li>Created order orchestration flows linking merchants (inventory management, order accepts), delivery riders (job offers, navigation), and users (real-time order tracking).</li>
+              <li>Integrated the official <strong>PhonePe SDK</strong> and <strong>Razorpay</strong>, enabling UPI, debit card, and netbanking transactions with automatic refund handles.</li>
+              <li>Built offline-first synchronization using Hive local storage to cache store menus, previous order details, and search indexes.</li>
+              <li>Set up MVVM state layers using Provider, resolving performance bottlenecks during high-volume screen re-renders.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-meta-col">
+          <div class="modal-meta-block">
+            <h4>Technologies & Stack</h4>
+            <div class="modal-tags">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Firebase Firestore</span>
+              <span>PhonePe SDK</span>
+              <span>Razorpay API</span>
+              <span>Hive Local DB</span>
+              <span>REST APIs</span>
+              <span>Provider State</span>
+            </div>
+          </div>
+          
+          <div class="modal-meta-block">
+            <h4>Architecture Details</h4>
+            <p>
+              Utilized clean package splits to share core networking layers, models, and UI component definitions across the Customer, Merchant, and Rider applications, saving 30% of standard development time.
+            </p>
+          </div>
+
+          <div class="modal-meta-block">
+            <h4>Store Links</h4>
+            <div class="modal-links">
+              <a href="https://github.com/vickypatelofficial" target="_blank" class="btn-primary-sm"><i class="fa-brands fa-google-play"></i> User App</a>
+              <a href="https://github.com/vickypatelofficial" target="_blank" class="btn-secondary-sm"><i class="fa-brands fa-apple"></i> App Store</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Astrosane Modal -->
+  <div id="modal-astrosane" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-astrosane-title">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-grid">
+        
+        <div class="modal-info-col">
+          <span class="modal-badge">Featured Case Study</span>
+          <h3 class="modal-title" id="modal-astrosane-title">Astrosane - Real-Time Consultation</h3>
+          <p class="modal-role">Role: Flutter Developer</p>
+          <p class="modal-date">Duration: Jan 2025 – Apr 2025</p>
+          
+          <div class="modal-section">
+            <h4>Overview</h4>
+            <p>
+              Astrosane is an on-demand consultation portal linking global users with verified astrologers and counselors. The app needed ultra-low latency real-time voice and video calls combined with real-time billing increments.
+            </p>
+          </div>
+          
+          <div class="modal-section">
+            <h4>Deliverables & Achievements</h4>
+            <ul class="modal-bullet-list">
+              <li>Integrated <strong>Agora RTC (Real-Time Communication)</strong> SDK for stable audio/video consultation feeds, adding noise cancellation profiles.</li>
+              <li>Designed real-time wallet deduction listeners that monitor session duration and automatically terminate the call if the user's balance drops below minimum limits.</li>
+              <li>Constructed scheduling logic, calendar appointments, and review systems.</li>
+              <li>Configured secure mobile sign-in utilizing Firebase Phone Authentication OTP.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-meta-col">
+          <div class="modal-meta-block">
+            <h4>Technologies & Stack</h4>
+            <div class="modal-tags">
+              <span>Flutter</span>
+              <span>Dart</span>
+              <span>Agora RTC SDK</span>
+              <span>Firebase Auth</span>
+              <span>Firebase Cloud Messaging</span>
+              <span>REST APIs</span>
+              <span>Provider</span>
+              <span>JSON Serialization</span>
+            </div>
+          </div>
+          
+          <div class="modal-meta-block">
+            <h4>Performance Metrics</h4>
+            <p>
+              Maintained call latency under 150ms globally and established seamless video-feed scaling across various screen shapes and sizes.
+            </p>
+          </div>
+
+          <div class="modal-meta-block">
+            <h4>Store Links</h4>
+            <div class="modal-links">
+              <a href="https://github.com/vickypatelofficial" target="_blank" class="btn-primary-sm"><i class="fa-brands fa-google-play"></i> Play Store</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
   </div>
 
   <!-- JavaScript File -->
