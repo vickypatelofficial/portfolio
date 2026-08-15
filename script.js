@@ -86,9 +86,10 @@ document.addEventListener('DOMContentLoaded', () => {
   const phoneCaption = document.getElementById('phone-slide-caption');
   
   const slidesInfo = [
-    { caption: "PoolPal — Live tracking and ride sharing app", text: "PoolPal Screen" },
-    { caption: "Zenfoo — Multi-vendor retail & food delivery platform", text: "Zenfoo Screen" },
-    { caption: "Astrosane — On-demand consultation powered by Agora RTC", text: "Astrosane Screen" }
+    { caption: "PoolPal — India's Smart Carpooling & Ridesharing Platform (poolpal.in)", text: "PoolPal Screen" },
+    { caption: "Zenfoo — Hyperlocal Grocery & Food Delivery Ecosystem", text: "Zenfoo Screen" },
+    { caption: "AstroSane — Real-Time Astrology Consultation & Puja Portal (astrosane.com)", text: "AstroSane Screen" },
+    { caption: "Chhavi Nirman — Professional Political & Festival Graphics Platform (chhavinirman.com)", text: "Chhavi Nirman Screen" }
   ];
   
   let currentSlideIndex = 0;
@@ -99,8 +100,9 @@ document.addEventListener('DOMContentLoaded', () => {
     
     currentSlideIndex = index;
     
-    // Shift track: there are 3 slides, so translate by index * -33.333%
-    const percentage = index * -33.333;
+    // Shift track: translate by index * -(100 / count)%
+    const count = slidesInfo.length;
+    const percentage = index * -(100 / count);
     phoneCarousel.style.transform = `translateX(${percentage}%)`;
     
     // Update active tab dot
@@ -258,7 +260,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   /* ==========================================================================
-     5. Contact Form Submissions
+     5. Contact Form Submissions (Direct Email to vickypatel19092002@gmail.com)
      ========================================================================== */
   const contactForm = document.getElementById('contactForm');
   
@@ -272,26 +274,195 @@ document.addEventListener('DOMContentLoaded', () => {
       const btnSpan = submitBtn.querySelector('span');
       const btnIcon = submitBtn.querySelector('i');
       
+      const name = document.getElementById('contact-name')?.value || '';
+      const email = document.getElementById('contact-email')?.value || '';
+      const phone = document.getElementById('contact-phone')?.value || '';
+      const subject = document.getElementById('contact-subject')?.value || 'Portfolio Inquiry';
+      const message = document.getElementById('contact-message')?.value || '';
+      
       // Store original contents
       const originalText = btnSpan ? btnSpan.innerText : 'Send message';
       const originalIconClass = btnIcon ? btnIcon.className : 'fa-solid fa-paper-plane';
       
       // Update state to loading
       submitBtn.disabled = true;
-      if (btnSpan) btnSpan.innerText = 'Sending...';
+      if (btnSpan) btnSpan.innerText = 'Sending to Vicky...';
       if (btnIcon) btnIcon.className = 'fa-solid fa-circle-notch fa-spin';
       
-      // Simulate network request
-      setTimeout(() => {
-        alert('Thank you! Your message has been sent successfully. Vicky will get back to you soon.');
+      // Send real email to Vicky's inbox via FormSubmit AJAX
+      fetch("https://formsubmit.co/ajax/vickypatel19092002@gmail.com", {
+        method: "POST",
+        headers: { 
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: name,
+          email: email,
+          phone: phone,
+          subject: subject,
+          message: message,
+          _subject: `🚀 New Project Inquiry from ${name}: ${subject}`,
+          _template: "table"
+        })
+      })
+      .then(response => response.json())
+      .then(data => {
+        showToast("✓ Thank you! Your inquiry was sent directly to Vicky's inbox.");
         contactForm.reset();
         
-        // Restore button state
+        submitBtn.disabled = false;
+        if (btnSpan) btnSpan.innerText = 'Message Sent ✓';
+        if (btnIcon) btnIcon.className = 'fa-solid fa-check';
+        
+        setTimeout(() => {
+          if (btnSpan) btnSpan.innerText = originalText;
+          if (btnIcon) btnIcon.className = originalIconClass;
+        }, 4000);
+      })
+      .catch(error => {
+        // Fallback mailto trigger
+        showToast("✓ Opening your email client to send message to Vicky...");
+        const messageInput = document.getElementById('contact-message')?.value?.trim();
+        const mailBody = messageInput ? `Hi Vicky\n\n${messageInput}` : 'Hi Vicky';
+        const mailSubject = subject && subject !== 'Portfolio Inquiry' ? subject : 'Hi Vicky';
+        window.location.href = `mailto:vickypatel19092002@gmail.com?subject=${encodeURIComponent(mailSubject)}&body=${encodeURIComponent(mailBody)}`;
+        
         submitBtn.disabled = false;
         if (btnSpan) btnSpan.innerText = originalText;
         if (btnIcon) btnIcon.className = originalIconClass;
-      }, 1500);
+      });
     });
+
+    // WhatsApp Direct Send Button Handler
+    const whatsappBtn = document.getElementById('btn-whatsapp-contact');
+    if (whatsappBtn) {
+      whatsappBtn.addEventListener('click', () => {
+        const messageInput = document.getElementById('contact-message')?.value?.trim();
+        const text = messageInput ? `Hi Vicky\n\n${messageInput}` : 'Hi Vicky';
+        const waUrl = `https://wa.me/917000117034?text=${encodeURIComponent(text)}`;
+        window.open(waUrl, '_blank');
+      });
+    }
   }
 
+  /* ==========================================================================
+     6. Work Card Phone Sliders (Multi-Screen Navigation)
+     ========================================================================== */
+  const cardMediaElements = document.querySelectorAll('.work-card-media');
+
+  cardMediaElements.forEach(media => {
+    const slides = media.querySelectorAll('.card-phone-slide');
+    const dots = media.querySelectorAll('.card-slider-dot');
+    const prevBtn = media.querySelector('.card-slider-btn.prev');
+    const nextBtn = media.querySelector('.card-slider-btn.next');
+    let currentIndex = 0;
+
+    if (slides.length <= 1) return;
+
+    const showSlide = (index) => {
+      currentIndex = (index + slides.length) % slides.length;
+      slides.forEach((slide, i) => {
+        slide.classList.toggle('active', i === currentIndex);
+      });
+      dots.forEach((dot, i) => {
+        dot.classList.toggle('active', i === currentIndex);
+      });
+    };
+
+    if (prevBtn) {
+      prevBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        showSlide(currentIndex - 1);
+      });
+    }
+
+    if (nextBtn) {
+      nextBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        showSlide(currentIndex + 1);
+      });
+    }
+
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', (e) => {
+        e.stopPropagation();
+        showSlide(i);
+      });
+    });
+  });
+
+  /* ==========================================================================
+     7. Card Mouse Spotlight Glow Effect (Linear/Vercel Aesthetic)
+     ========================================================================== */
+  const glowCards = document.querySelectorAll('.work-card, .skill-category-card, .why-hire-card, .exp-card-body, .skills-spec-sheet');
+  
+  glowCards.forEach(card => {
+    card.addEventListener('mousemove', (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      card.style.setProperty('--mouse-x', `${x}px`);
+      card.style.setProperty('--mouse-y', `${y}px`);
+    });
+  });
+
+  /* ==========================================================================
+     8. Work Category Filter Buttons
+     ========================================================================== */
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const projectCards = document.querySelectorAll('.work-card');
+
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const filterValue = btn.getAttribute('data-filter');
+
+      projectCards.forEach(card => {
+        const cardCategory = card.getAttribute('data-category');
+        if (filterValue === 'all' || cardCategory === filterValue) {
+          card.style.display = 'flex';
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(12px)';
+          setTimeout(() => {
+            card.style.transition = 'all 0.35s cubic-bezier(0.16, 1, 0.3, 1)';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, 40);
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+  });
+
 });
+
+/* ==========================================================================
+   8. Global 1-Click Copy & Toast Notification Utility
+   ========================================================================== */
+window.copyToClipboard = (text, label) => {
+  navigator.clipboard.writeText(text).then(() => {
+    showToast(`✓ Copied ${label} to clipboard!`);
+  }).catch(() => {
+    showToast(`✓ ${label}: ${text}`);
+  });
+};
+
+function showToast(message) {
+  let toast = document.getElementById('portfolio-toast');
+  if (!toast) {
+    toast = document.createElement('div');
+    toast.id = 'portfolio-toast';
+    document.body.appendChild(toast);
+  }
+  toast.innerHTML = `<i class="fa-solid fa-circle-check" style="color: #38bdf8;"></i> ${message}`;
+  toast.className = 'show';
+  setTimeout(() => {
+    toast.className = '';
+  }, 2500);
+}
+
+
